@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Node.js Lab Repository
 
 This repository contains my **Node.js lab exercises and practical work**. It covers the fundamentals of Node.js, the event loop, CRUD operations, JSON-based data handling, NPM, and modular JavaScript.
@@ -57,3 +58,6 @@ node index.js
 ## 🎯 Purpose
 
 The purpose of this repository is to document my Node.js lab work and practice the fundamental concepts required for backend development using Node.js.
+=======
+# fsd3-13-168
+>>>>>>> 8044e284686d763e5f30921d1a978ea33b71b483
